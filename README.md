@@ -2,9 +2,10 @@
 
 A trust-first, multi-model **Software Factory** customization bundle for **Google Antigravity**—combining structured human-in-the-loop gates, isolated worktree implementation, adversarial zero-self-approval code review, real-product `/browser` verification, and check-first `/learn` hardening.
 
+- **v1.0.0 Release**: [v1.0.0](https://github.com/ooshvedoo/antigravity-software-factory/releases/tag/v1.0.0)
 - **Live Example Repo**: [pulsegrid-saas-pricing-calculator](https://github.com/ooshvedoo/pulsegrid-saas-pricing-calculator)
 - **Live Example Demo**: [PulseGrid on GitHub Pages](https://ooshvedoo.github.io/pulsegrid-saas-pricing-calculator/)
-- **GitHub Project Hub**: *Linked under `Antigravity Software Factory — Tool & Live Demo` (see project tab)*
+- **GitHub Project Hub**: [Antigravity Software Factory — Tool & Live Demo](https://github.com/users/ooshvedoo/projects/1)
 
 ---
 
